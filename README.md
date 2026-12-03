@@ -67,6 +67,7 @@ Below is a curated list of awesome software and other resources to enable those 
  * [Light and Matter](http://lightandmatter.com/) - Benjamin Crowell's free-to-download, cheap-to-buy open source physics textbooks.
  * [OpenStax](https://openstax.org/) - Repository of open-licensed and collaboratively-edited textbooks on many basic subjects. You can download them as ebooks or order print copies.
  * [PhET Simulations](https://phet.colorado.edu/en/simulations/category/chemistry) - CU Boulder interactive physics and chemistry simulations.
+ * [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - Free, no-sign-up browser-based structural engineering and physics bridge simulation showing live tension/compression stress colours and slow-motion failure replays.
  * [United Diversity Co-op Library](http://library.uniteddiversity.coop/) - A vast library of interesting textbooks and other resources in PDF form on such topics as permaculture, agriculture, economics, crafts and activism.
  * [Microbe Wiki](https://microbewiki.kenyon.edu/index.php/MicrobeWiki) - A large student-edited multi-institutional wiki for microbiology.
  * [OpenCulture Textbooks](http://www.openculture.com/free_textbooks) - The textbook section of a website dedicated to the open sharing of information.
