@@ -81,6 +81,7 @@ Below is a curated list of awesome software and other resources to enable those 
  * [Bento Box](https://www.bento.bio/) - A low-cost PCR workstation from Bento Lab.
  * [OpenTrons](http://opentrons.com/) - An open-source liquid-handling robot.
  * [OpenPCR](http://openpcr.org/) - An open-source PCR thermocycler.
+- [Peptide Lab Calculators](https://github.com/gaogao145/peptide-lab-calculators) - Open-source (MIT) browser calculators for peptide molecular weight from sequence, molarity, and dilution. No sign-up. (Disclosure: maintained by OmicPeptide, a research peptide supplier.)
  * [SGD](http://www.yeastgenome.org) - Stanford University's Saccharomyces Genome Database.
  * [BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi) - Search tool for local alignment.
  * [IORodeo](http://iorodeo.com/) - Sells a cheap open-source potentiostat, a colorimeter, and some other equipment.
