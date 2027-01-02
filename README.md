@@ -43,6 +43,8 @@ Below is a curated list of awesome software and other resources to enable those 
  * [YData Profiling](https://docs.profiling.ydata.ai/latest/) - A general-purpose open-source data profiler for high-level analysis of a dataset.
  * [Desbordante](https://github.com/desbordante/desbordante-core) - An open-source data profiler specifically focused on discovery and validation of complex patterns in data. 
 
+* [Pascal to Bar Converter](https://pascaltobar.online/) - Free pressure calculator converting Pascal to bar exactly (1 bar = 100,000 Pa), with related unit equivalents.
+
 ### Publishing , Collaboration and Organization
 
  * [Zotero](https://www.zotero.org/) - Open-source citation management software.
