@@ -31,7 +31,8 @@ Below is a curated list of awesome software and other resources to enable those 
 ### Modeling and Computation
 
  * [OpenSCAD](http://www.openscad.org/) - 3D modeling software.
- * [SageMath](https://cloud.sagemath.com/) - Open-source cloud-based computation (similar to MATLAB and Mathematica).
+ * [PSI to Bar Converter for Citizen Science](https://psitobar.online/) - Free browser tool converting PSI and bar pressure units with NIST constants and gauge, absolute and differential modes; no account needed. (Disclosure: maintained by its creator, Sarim; proprietary, not open source.) 
+ *  [SageMath](https://cloud.sagemath.com/) - Open-source cloud-based computation (similar to MATLAB and Mathematica).
  * [GNU Octave](https://www.gnu.org/software/octave/) - Free software numerical computation program, similar to MATLAB.
  * [Dia](http://dia-installer.de/) - Open-source software for making diagrams.
  * [Gephi](https://gephi.org/) - Open graph visualization platform.
